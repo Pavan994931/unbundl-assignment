@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pavan | Unbundl Landing Page</title>
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Main script -->
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- =========================================================
+       SECTION 1: HEADER + NAVBAR
+       ========================================================= -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="#hero" class="logo">
+        Unbundl<span>.</span>
+      </a>
+
+      <!-- Mobile menu button -->
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Main navigation links -->
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#sections">Sections</a></li>
+        <li><a href="#metrics">Stats</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary nav-cta">Get in touch</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 2: HERO
+         ========================================================= -->
+    <section id="hero" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Web Dev Intern – Test Assignment</p>
+          <h1>Landing page coded by Pavan Kumar Varikunta.</h1>
+          <p class="hero-subtitle">
+            I built this responsive landing page from the provided Figma design using
+            only HTML, CSS, and JavaScript. The layout adapts to different screen sizes
+            and includes a mobile navigation menu with smooth scrolling.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#sections" class="btn btn-primary">View selected sections</a>
+            <a href="#features" class="btn btn-outline">See page features</a>
+          </div>
+
+          <div class="hero-meta">
+            <div>
+              <strong>48 hrs</strong>
+              <span>Assignment duration</span>
+            </div>
+            <div>
+              <strong>6+</strong>
+              <span>Sections implemented</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span>Core technologies</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <h2>Project summary</h2>
+            <p>
+              This page follows the structure of a typical marketing landing page:
+              clear header, hero area, feature blocks, process, social proof, and a
+              final call-to-action.
+            </p>
+            <ul class="hero-list">
+              <li>Semantic HTML structure</li>
+              <li>Responsive Grid & Flexbox layout</li>
+              <li>Vanilla JavaScript interactions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: FEATURES
+         ========================================================= -->
+    <section id="features" class="section features">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Page features</p>
+          <h2>What this landing page includes</h2>
+          <p class="section-subtitle">
+            The goal of this assignment is to convert the design into clean, semantic
+            and responsive front-end code. Below are some of the key features I focused on.
+          </p>
+        </header>
+
+        <div class="grid-3">
+          <article class="card feature-card">
+            <h3>Semantic structure</h3>
+            <p>
+              I used elements like <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>,
+              <code>&lt;section&gt;</code> and <code>&lt;footer&gt;</code> to keep the layout
+              meaningful and easier to maintain.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <h3>Responsive layout</h3>
+            <p>
+              The design is mobile-first and uses CSS Grid and Flexbox for adapting to
+              different screen sizes without breaking the layout.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <h3>Lightweight interactivity</h3>
+            <p>
+              A simple JavaScript file controls the mobile navbar toggle and smooth
+              scrolling to sections, without any external framework.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: PROCESS / HOW I WORKED
+         ========================================================= -->
+    <section id="process" class="section process">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Process</p>
+          <h2>How I approached this assignment</h2>
+        </header>
+
+        <div class="grid-3">
+          <article class="card process-card">
+            <span class="step-label">Step 1</span>
+            <h3>Studied the Figma design</h3>
+            <p>
+              I looked at the layout, spacing, colors and typography in the design and
+              selected six sections that represent the main flow of the page.
+            </p>
+          </article>
+
+          <article class="card process-card">
+            <span class="step-label">Step 2</span>
+            <h3>Built the HTML structure</h3>
+            <p>
+              I created the base HTML with all sections, then connected the stylesheet
+              and script files to keep the project organised.
+            </p>
+          </article>
+
+          <article class="card process-card">
+            <span class="step-label">Step 3</span>
+            <h3>Styled and refined details</h3>
+            <p>
+              I styled each section, checked mobile and desktop views, and added small
+              animations like hover states and smooth scrolling.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: SELECTED FIGMA SECTIONS (CORE OF ASSIGNMENT)
+         ========================================================= -->
+    <section id="sections" class="section sections">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Selected from Figma</p>
+          <h2>Sections implemented in this page</h2>
+          <p class="section-subtitle">
+            The assignment asked to choose any six sections from the Figma file. Here
+            is how I mapped those designs into this implementation.
+          </p>
+        </header>
+
+        <div class="grid-3">
+          <article class="card section-card">
+            <h3>Header &amp; navigation</h3>
+            <p>
+              Contains the logo and primary navigation. On smaller screens the links
+              collapse into a hamburger menu controlled by JavaScript.
+            </p>
+          </article>
+
+          <article class="card section-card">
+            <h3>Hero section</h3>
+            <p>
+              The hero introduces the page, explains the assignment briefly, and shows
+              key stats such as duration and number of sections.
+            </p>
+          </article>
+
+          <article class="card section-card">
+            <h3>Features / value section</h3>
+            <p>
+              A three-column layout that lists the main strengths of this build: semantics,
+              responsiveness and interactivity.
+            </p>
+          </article>
+
+          <article class="card section-card">
+            <h3>Process section</h3>
+            <p>
+              Describes my personal workflow in three simple steps, making the page more
+              readable for reviewers.
+            </p>
+          </article>
+
+          <article class="card section-card">
+            <h3>Stats section</h3>
+            <p>
+              Shows simple metrics related to the assignment and the technologies used,
+              presented in a compact grid.
+            </p>
+          </article>
+
+          <article class="card section-card">
+            <h3>Testimonials &amp; Call-to-action</h3>
+            <p>
+              Provides basic social proof and ends with a clear button encouraging the
+              viewer to reach out.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: METRICS / STATS
+         ========================================================= -->
+    <section id="metrics" class="section metrics">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Stats</p>
+          <h2>Simple metrics about this page</h2>
+        </header>
+
+        <div class="metrics-grid">
+          <div class="metric">
+            <span class="metric-value">100%</span>
+            <span class="metric-label">Responsive layout</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">6</span>
+            <span class="metric-label">Main sections implemented</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">3</span>
+            <span class="metric-label">Files (HTML, CSS, JS)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">0</span>
+            <span class="metric-label">Frameworks used</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: TESTIMONIALS / SOCIAL PROOF
+         ========================================================= -->
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Feedback (sample)</p>
+          <h2>How this page could be reviewed</h2>
+        </header>
+
+        <div class="grid-2">
+          <article class="card testimonial-card">
+            <p class="quote">
+              “The implementation is neat and easy to follow. The navigation works well
+              on mobile and the sections clearly reflect the Figma structure.”
+            </p>
+            <p class="author">– Example reviewer</p>
+          </article>
+
+          <article class="card testimonial-card">
+            <p class="quote">
+              “Good use of semantic HTML and responsive layout techniques. The code is
+              well-organised into separate HTML, CSS and JS files.”
+            </p>
+            <p class="author">– Example front-end mentor</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: CONTACT / FINAL CTA
+         ========================================================= -->
+    <section id="contact" class="section cta">
+      <div class="container cta-inner">
+        <div class="cta-copy">
+          <h2>Interested in my work?</h2>
+          <p>
+            This landing page was built as part of the Unbundl Web Dev Intern assignment.
+            I am happy to walk through the code and explain any part of the implementation.
+          </p>
+        </div>
+
+        <div class="cta-actions">
+          <a href="mailto:pavankumar.example@mail.com" class="btn btn-light">
+            Email me
+          </a>
+          <a href="#hero" class="btn btn-outline">
+            Back to top
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 Unbundl Assignment • Built by Pavan Kumar Varikunta</p>
+      <ul class="footer-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#sections">Sections</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
